@@ -9,7 +9,7 @@ This workflow eliminates manual sorting of job applications by automatically cap
 ## Demo
 
 - **Video Walkthrough:** [Watch on Loom](https://www.loom.com/share/cab1b4acf313410abe10e4f9d61bd63c)
-- **Workflow Screenshot:** ![Recruitment Workflow](screenshots/workflow.png)
+- **Workflow Screenshot:** ![Recruitment Workflow](Screenshot)
 
 ## How It Works
 
